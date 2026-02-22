@@ -1,0 +1,18 @@
+{
+  "architecture": null,
+  "batch_size": 64,
+  "dataset_train": "C:\\Users\\Michael\\Documents\\syn2real-pointcloud-classification\\data\\synthetic",
+  "dataset_val": "C:\\Users\\Michael\\Documents\\syn2real-pointcloud-classification\\data\\finetune_val",
+  "device": "cpu",
+  "early_stopping_patience": 30,
+  "epochs": 500,
+  "finetuning_path": null,
+  "k_folds": 3,
+  "learning_rate": 0.0001,
+  "lr_gamma": 0.5,
+  "model": "pointtransformer",
+  "num_classes": 10,
+  "rlr_step_size": 16,
+  "use_kfold": false,
+  "weight_decay": 1e-06
+}

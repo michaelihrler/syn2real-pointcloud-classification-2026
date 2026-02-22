@@ -1,0 +1,131 @@
+2026-01-21 06:36:55,649 - INFO - Using device: cpu
+2026-01-21 06:43:55,253 - INFO - Epoch 1 | Train Loss: 2.3408 | Train Acc: 0.1000 | Train Prec: 0.1000 | Train Rec: 0.1000 | Train F1: 0.0987
+2026-01-21 06:44:18,739 - INFO - Val Loss: 2.3234 | Val Acc: 0.1000 | Val Prec: 0.0100 | Val Rec: 0.1000 | Val F1: 0.0182
+2026-01-21 06:44:18,792 - INFO - Saved best model (F1: 0.0182)
+2026-01-21 06:51:19,231 - INFO - Epoch 2 | Train Loss: 2.3105 | Train Acc: 0.1020 | Train Prec: 0.0893 | Train Rec: 0.1020 | Train F1: 0.0885
+2026-01-21 06:51:42,996 - INFO - Val Loss: 2.2942 | Val Acc: 0.1300 | Val Prec: 0.0682 | Val Rec: 0.1300 | Val F1: 0.0629
+2026-01-21 06:51:43,033 - INFO - Saved best model (F1: 0.0629)
+2026-01-21 06:58:41,551 - INFO - Epoch 3 | Train Loss: 2.1278 | Train Acc: 0.1955 | Train Prec: 0.1793 | Train Rec: 0.1955 | Train F1: 0.1788
+2026-01-21 06:59:04,913 - INFO - Val Loss: 2.4880 | Val Acc: 0.1000 | Val Prec: 0.0577 | Val Rec: 0.1000 | Val F1: 0.0692
+2026-01-21 06:59:04,959 - INFO - Saved best model (F1: 0.0692)
+2026-01-21 07:06:05,036 - INFO - Epoch 4 | Train Loss: 1.9183 | Train Acc: 0.2775 | Train Prec: 0.2475 | Train Rec: 0.2775 | Train F1: 0.2519
+2026-01-21 07:06:28,571 - INFO - Val Loss: 3.3185 | Val Acc: 0.0600 | Val Prec: 0.0378 | Val Rec: 0.0600 | Val F1: 0.0455
+2026-01-21 07:13:24,673 - INFO - Epoch 5 | Train Loss: 1.7920 | Train Acc: 0.3410 | Train Prec: 0.3150 | Train Rec: 0.3410 | Train F1: 0.3185
+2026-01-21 07:13:48,714 - INFO - Val Loss: 3.1226 | Val Acc: 0.1050 | Val Prec: 0.1211 | Val Rec: 0.1050 | Val F1: 0.0791
+2026-01-21 07:13:48,746 - INFO - Saved best model (F1: 0.0791)
+2026-01-21 07:20:46,331 - INFO - Epoch 6 | Train Loss: 1.6930 | Train Acc: 0.3640 | Train Prec: 0.3450 | Train Rec: 0.3640 | Train F1: 0.3499
+2026-01-21 07:21:09,783 - INFO - Val Loss: 3.3047 | Val Acc: 0.0850 | Val Prec: 0.0785 | Val Rec: 0.0850 | Val F1: 0.0786
+2026-01-21 07:28:10,256 - INFO - Epoch 7 | Train Loss: 1.5886 | Train Acc: 0.4120 | Train Prec: 0.3991 | Train Rec: 0.4120 | Train F1: 0.4009
+2026-01-21 07:28:34,084 - INFO - Val Loss: 3.8484 | Val Acc: 0.0550 | Val Prec: 0.0429 | Val Rec: 0.0550 | Val F1: 0.0424
+2026-01-21 07:35:33,965 - INFO - Epoch 8 | Train Loss: 1.4814 | Train Acc: 0.4485 | Train Prec: 0.4388 | Train Rec: 0.4485 | Train F1: 0.4402
+2026-01-21 07:35:57,554 - INFO - Val Loss: 4.0161 | Val Acc: 0.0800 | Val Prec: 0.1572 | Val Rec: 0.0800 | Val F1: 0.0624
+2026-01-21 07:42:59,045 - INFO - Epoch 9 | Train Loss: 1.4018 | Train Acc: 0.4835 | Train Prec: 0.4764 | Train Rec: 0.4835 | Train F1: 0.4778
+2026-01-21 07:43:23,159 - INFO - Val Loss: 4.2444 | Val Acc: 0.0750 | Val Prec: 0.0721 | Val Rec: 0.0750 | Val F1: 0.0668
+2026-01-21 07:50:19,925 - INFO - Epoch 10 | Train Loss: 1.3529 | Train Acc: 0.4890 | Train Prec: 0.4878 | Train Rec: 0.4890 | Train F1: 0.4867
+2026-01-21 07:50:43,893 - INFO - Val Loss: 4.5765 | Val Acc: 0.0850 | Val Prec: 0.1024 | Val Rec: 0.0850 | Val F1: 0.0882
+2026-01-21 07:50:43,930 - INFO - Saved best model (F1: 0.0882)
+2026-01-21 07:57:40,701 - INFO - Epoch 11 | Train Loss: 1.3127 | Train Acc: 0.5085 | Train Prec: 0.4999 | Train Rec: 0.5085 | Train F1: 0.5024
+2026-01-21 07:58:04,322 - INFO - Val Loss: 4.3325 | Val Acc: 0.0850 | Val Prec: 0.0569 | Val Rec: 0.0850 | Val F1: 0.0656
+2026-01-21 08:05:05,154 - INFO - Epoch 12 | Train Loss: 1.2225 | Train Acc: 0.5485 | Train Prec: 0.5448 | Train Rec: 0.5485 | Train F1: 0.5458
+2026-01-21 08:05:29,381 - INFO - Val Loss: 4.7072 | Val Acc: 0.0950 | Val Prec: 0.0776 | Val Rec: 0.0950 | Val F1: 0.0789
+2026-01-21 08:12:15,620 - INFO - Epoch 13 | Train Loss: 1.2130 | Train Acc: 0.5455 | Train Prec: 0.5383 | Train Rec: 0.5455 | Train F1: 0.5410
+2026-01-21 08:12:38,680 - INFO - Val Loss: 4.6703 | Val Acc: 0.0850 | Val Prec: 0.0772 | Val Rec: 0.0850 | Val F1: 0.0765
+2026-01-21 08:19:20,123 - INFO - Epoch 14 | Train Loss: 1.1506 | Train Acc: 0.5675 | Train Prec: 0.5633 | Train Rec: 0.5675 | Train F1: 0.5644
+2026-01-21 08:19:43,091 - INFO - Val Loss: 4.3293 | Val Acc: 0.0950 | Val Prec: 0.1013 | Val Rec: 0.0950 | Val F1: 0.0829
+2026-01-21 08:26:26,678 - INFO - Epoch 15 | Train Loss: 1.1252 | Train Acc: 0.5840 | Train Prec: 0.5801 | Train Rec: 0.5840 | Train F1: 0.5803
+2026-01-21 08:26:49,917 - INFO - Val Loss: 4.8882 | Val Acc: 0.1050 | Val Prec: 0.0917 | Val Rec: 0.1050 | Val F1: 0.0827
+2026-01-21 08:33:34,156 - INFO - Epoch 16 | Train Loss: 1.1247 | Train Acc: 0.5885 | Train Prec: 0.5810 | Train Rec: 0.5885 | Train F1: 0.5840
+2026-01-21 08:33:57,754 - INFO - Val Loss: 4.5801 | Val Acc: 0.1200 | Val Prec: 0.1157 | Val Rec: 0.1200 | Val F1: 0.1119
+2026-01-21 08:33:57,792 - INFO - Saved best model (F1: 0.1119)
+2026-01-21 08:40:45,793 - INFO - Epoch 17 | Train Loss: 1.0294 | Train Acc: 0.6085 | Train Prec: 0.6076 | Train Rec: 0.6085 | Train F1: 0.6078
+2026-01-21 08:41:09,496 - INFO - Val Loss: 4.7259 | Val Acc: 0.1400 | Val Prec: 0.1171 | Val Rec: 0.1400 | Val F1: 0.1185
+2026-01-21 08:41:09,536 - INFO - Saved best model (F1: 0.1185)
+2026-01-21 08:47:58,965 - INFO - Epoch 18 | Train Loss: 1.0515 | Train Acc: 0.6060 | Train Prec: 0.5995 | Train Rec: 0.6060 | Train F1: 0.6018
+2026-01-21 08:48:22,472 - INFO - Val Loss: 5.2461 | Val Acc: 0.1100 | Val Prec: 0.1044 | Val Rec: 0.1100 | Val F1: 0.0952
+2026-01-21 08:55:10,988 - INFO - Epoch 19 | Train Loss: 1.0612 | Train Acc: 0.6165 | Train Prec: 0.6141 | Train Rec: 0.6165 | Train F1: 0.6147
+2026-01-21 08:55:34,158 - INFO - Val Loss: 4.5544 | Val Acc: 0.1050 | Val Prec: 0.1044 | Val Rec: 0.1050 | Val F1: 0.0943
+2026-01-21 09:02:20,902 - INFO - Epoch 20 | Train Loss: 0.9732 | Train Acc: 0.6495 | Train Prec: 0.6480 | Train Rec: 0.6495 | Train F1: 0.6482
+2026-01-21 09:02:44,377 - INFO - Val Loss: 4.7521 | Val Acc: 0.0950 | Val Prec: 0.0745 | Val Rec: 0.0950 | Val F1: 0.0764
+2026-01-21 09:09:34,413 - INFO - Epoch 21 | Train Loss: 1.0135 | Train Acc: 0.6370 | Train Prec: 0.6332 | Train Rec: 0.6370 | Train F1: 0.6338
+2026-01-21 09:09:57,970 - INFO - Val Loss: 5.3146 | Val Acc: 0.1400 | Val Prec: 0.1310 | Val Rec: 0.1400 | Val F1: 0.1278
+2026-01-21 09:09:58,004 - INFO - Saved best model (F1: 0.1278)
+2026-01-21 09:16:50,335 - INFO - Epoch 22 | Train Loss: 0.9736 | Train Acc: 0.6450 | Train Prec: 0.6426 | Train Rec: 0.6450 | Train F1: 0.6432
+2026-01-21 09:17:13,414 - INFO - Val Loss: 5.1792 | Val Acc: 0.0800 | Val Prec: 0.0888 | Val Rec: 0.0800 | Val F1: 0.0767
+2026-01-21 09:24:01,819 - INFO - Epoch 23 | Train Loss: 0.9437 | Train Acc: 0.6520 | Train Prec: 0.6491 | Train Rec: 0.6520 | Train F1: 0.6501
+2026-01-21 09:24:24,929 - INFO - Val Loss: 5.2645 | Val Acc: 0.0950 | Val Prec: 0.0853 | Val Rec: 0.0950 | Val F1: 0.0837
+2026-01-21 09:31:10,533 - INFO - Epoch 24 | Train Loss: 0.9597 | Train Acc: 0.6595 | Train Prec: 0.6590 | Train Rec: 0.6595 | Train F1: 0.6590
+2026-01-21 09:31:33,506 - INFO - Val Loss: 4.7602 | Val Acc: 0.1800 | Val Prec: 0.1412 | Val Rec: 0.1800 | Val F1: 0.1495
+2026-01-21 09:31:33,576 - INFO - Saved best model (F1: 0.1495)
+2026-01-21 09:38:21,810 - INFO - Epoch 25 | Train Loss: 0.9329 | Train Acc: 0.6590 | Train Prec: 0.6584 | Train Rec: 0.6590 | Train F1: 0.6584
+2026-01-21 09:38:44,737 - INFO - Val Loss: 4.2439 | Val Acc: 0.1700 | Val Prec: 0.1615 | Val Rec: 0.1700 | Val F1: 0.1567
+2026-01-21 09:38:44,769 - INFO - Saved best model (F1: 0.1567)
+2026-01-21 09:45:31,116 - INFO - Epoch 26 | Train Loss: 0.8750 | Train Acc: 0.6800 | Train Prec: 0.6786 | Train Rec: 0.6800 | Train F1: 0.6789
+2026-01-21 09:45:54,194 - INFO - Val Loss: 5.3397 | Val Acc: 0.1350 | Val Prec: 0.1171 | Val Rec: 0.1350 | Val F1: 0.1143
+2026-01-21 09:52:41,083 - INFO - Epoch 27 | Train Loss: 0.9289 | Train Acc: 0.6690 | Train Prec: 0.6682 | Train Rec: 0.6690 | Train F1: 0.6682
+2026-01-21 09:53:04,000 - INFO - Val Loss: 5.1354 | Val Acc: 0.1100 | Val Prec: 0.1032 | Val Rec: 0.1100 | Val F1: 0.1013
+2026-01-21 09:59:56,025 - INFO - Epoch 28 | Train Loss: 0.8573 | Train Acc: 0.6865 | Train Prec: 0.6849 | Train Rec: 0.6865 | Train F1: 0.6853
+2026-01-21 10:00:19,466 - INFO - Val Loss: 5.3315 | Val Acc: 0.1200 | Val Prec: 0.1020 | Val Rec: 0.1200 | Val F1: 0.1082
+2026-01-21 10:07:06,370 - INFO - Epoch 29 | Train Loss: 0.8730 | Train Acc: 0.6805 | Train Prec: 0.6802 | Train Rec: 0.6805 | Train F1: 0.6800
+2026-01-21 10:07:29,743 - INFO - Val Loss: 5.5209 | Val Acc: 0.2050 | Val Prec: 0.1879 | Val Rec: 0.2050 | Val F1: 0.1761
+2026-01-21 10:07:29,777 - INFO - Saved best model (F1: 0.1761)
+2026-01-21 10:14:17,778 - INFO - Epoch 30 | Train Loss: 0.8728 | Train Acc: 0.6805 | Train Prec: 0.6793 | Train Rec: 0.6805 | Train F1: 0.6795
+2026-01-21 10:14:41,525 - INFO - Val Loss: 5.4242 | Val Acc: 0.1150 | Val Prec: 0.1191 | Val Rec: 0.1150 | Val F1: 0.1093
+2026-01-21 10:21:32,698 - INFO - Epoch 31 | Train Loss: 0.8504 | Train Acc: 0.6875 | Train Prec: 0.6879 | Train Rec: 0.6875 | Train F1: 0.6871
+2026-01-21 10:21:56,396 - INFO - Val Loss: 5.5912 | Val Acc: 0.1550 | Val Prec: 0.1473 | Val Rec: 0.1550 | Val F1: 0.1367
+2026-01-21 10:28:44,056 - INFO - Epoch 32 | Train Loss: 0.8980 | Train Acc: 0.6735 | Train Prec: 0.6688 | Train Rec: 0.6735 | Train F1: 0.6705
+2026-01-21 10:29:07,862 - INFO - Val Loss: 4.6953 | Val Acc: 0.1650 | Val Prec: 0.1435 | Val Rec: 0.1650 | Val F1: 0.1430
+2026-01-21 10:35:57,998 - INFO - Epoch 33 | Train Loss: 0.8136 | Train Acc: 0.7025 | Train Prec: 0.7024 | Train Rec: 0.7025 | Train F1: 0.7015
+2026-01-21 10:36:23,013 - INFO - Val Loss: 5.6353 | Val Acc: 0.1150 | Val Prec: 0.1476 | Val Rec: 0.1150 | Val F1: 0.1193
+2026-01-21 10:43:10,242 - INFO - Epoch 34 | Train Loss: 0.8590 | Train Acc: 0.7000 | Train Prec: 0.6956 | Train Rec: 0.7000 | Train F1: 0.6971
+2026-01-21 10:43:33,735 - INFO - Val Loss: 5.4258 | Val Acc: 0.1150 | Val Prec: 0.1297 | Val Rec: 0.1150 | Val F1: 0.0989
+2026-01-21 10:50:25,112 - INFO - Epoch 35 | Train Loss: 0.8390 | Train Acc: 0.6920 | Train Prec: 0.6918 | Train Rec: 0.6920 | Train F1: 0.6916
+2026-01-21 10:50:48,347 - INFO - Val Loss: 5.1003 | Val Acc: 0.1300 | Val Prec: 0.1062 | Val Rec: 0.1300 | Val F1: 0.1084
+2026-01-21 10:57:29,555 - INFO - Epoch 36 | Train Loss: 0.8648 | Train Acc: 0.6860 | Train Prec: 0.6840 | Train Rec: 0.6860 | Train F1: 0.6839
+2026-01-21 10:57:52,608 - INFO - Val Loss: 4.8121 | Val Acc: 0.1550 | Val Prec: 0.1217 | Val Rec: 0.1550 | Val F1: 0.1319
+2026-01-21 11:04:33,580 - INFO - Epoch 37 | Train Loss: 0.7888 | Train Acc: 0.7200 | Train Prec: 0.7176 | Train Rec: 0.7200 | Train F1: 0.7182
+2026-01-21 11:04:56,709 - INFO - Val Loss: 5.6760 | Val Acc: 0.1100 | Val Prec: 0.2017 | Val Rec: 0.1100 | Val F1: 0.1023
+2026-01-21 11:11:51,530 - INFO - Epoch 38 | Train Loss: 0.8119 | Train Acc: 0.7125 | Train Prec: 0.7117 | Train Rec: 0.7125 | Train F1: 0.7110
+2026-01-21 11:12:15,162 - INFO - Val Loss: 5.3799 | Val Acc: 0.1300 | Val Prec: 0.1134 | Val Rec: 0.1300 | Val F1: 0.1080
+2026-01-21 11:19:22,732 - INFO - Epoch 39 | Train Loss: 0.7283 | Train Acc: 0.7355 | Train Prec: 0.7356 | Train Rec: 0.7355 | Train F1: 0.7352
+2026-01-21 11:19:46,701 - INFO - Val Loss: 5.5756 | Val Acc: 0.1800 | Val Prec: 0.1814 | Val Rec: 0.1800 | Val F1: 0.1703
+2026-01-21 11:26:49,566 - INFO - Epoch 40 | Train Loss: 0.7767 | Train Acc: 0.7215 | Train Prec: 0.7209 | Train Rec: 0.7215 | Train F1: 0.7202
+2026-01-21 11:27:13,437 - INFO - Val Loss: 5.2229 | Val Acc: 0.1500 | Val Prec: 0.1500 | Val Rec: 0.1500 | Val F1: 0.1415
+2026-01-21 11:34:14,932 - INFO - Epoch 41 | Train Loss: 0.7633 | Train Acc: 0.7220 | Train Prec: 0.7181 | Train Rec: 0.7220 | Train F1: 0.7189
+2026-01-21 11:34:39,764 - INFO - Val Loss: 5.4830 | Val Acc: 0.1000 | Val Prec: 0.0985 | Val Rec: 0.1000 | Val F1: 0.0874
+2026-01-21 11:41:44,750 - INFO - Epoch 42 | Train Loss: 0.7701 | Train Acc: 0.7145 | Train Prec: 0.7123 | Train Rec: 0.7145 | Train F1: 0.7131
+2026-01-21 11:42:09,225 - INFO - Val Loss: 5.5176 | Val Acc: 0.1700 | Val Prec: 0.1391 | Val Rec: 0.1700 | Val F1: 0.1463
+2026-01-21 11:49:09,955 - INFO - Epoch 43 | Train Loss: 0.7793 | Train Acc: 0.7170 | Train Prec: 0.7153 | Train Rec: 0.7170 | Train F1: 0.7156
+2026-01-21 11:49:33,874 - INFO - Val Loss: 6.0696 | Val Acc: 0.1600 | Val Prec: 0.1333 | Val Rec: 0.1600 | Val F1: 0.1427
+2026-01-21 11:56:35,409 - INFO - Epoch 44 | Train Loss: 0.7729 | Train Acc: 0.7270 | Train Prec: 0.7253 | Train Rec: 0.7270 | Train F1: 0.7255
+2026-01-21 11:56:59,158 - INFO - Val Loss: 5.2729 | Val Acc: 0.1950 | Val Prec: 0.1706 | Val Rec: 0.1950 | Val F1: 0.1723
+2026-01-21 12:04:01,526 - INFO - Epoch 45 | Train Loss: 0.7667 | Train Acc: 0.7240 | Train Prec: 0.7235 | Train Rec: 0.7240 | Train F1: 0.7230
+2026-01-21 12:04:25,301 - INFO - Val Loss: 5.7495 | Val Acc: 0.0850 | Val Prec: 0.1041 | Val Rec: 0.0850 | Val F1: 0.0896
+2026-01-21 12:11:23,153 - INFO - Epoch 46 | Train Loss: 0.7884 | Train Acc: 0.7155 | Train Prec: 0.7121 | Train Rec: 0.7155 | Train F1: 0.7134
+2026-01-21 12:11:46,258 - INFO - Val Loss: 6.2513 | Val Acc: 0.1450 | Val Prec: 0.1614 | Val Rec: 0.1450 | Val F1: 0.1364
+2026-01-21 12:18:46,634 - INFO - Epoch 47 | Train Loss: 0.7563 | Train Acc: 0.7375 | Train Prec: 0.7366 | Train Rec: 0.7375 | Train F1: 0.7366
+2026-01-21 12:19:09,871 - INFO - Val Loss: 5.6431 | Val Acc: 0.1300 | Val Prec: 0.1226 | Val Rec: 0.1300 | Val F1: 0.1175
+2026-01-21 12:26:10,736 - INFO - Epoch 48 | Train Loss: 0.7190 | Train Acc: 0.7560 | Train Prec: 0.7551 | Train Rec: 0.7560 | Train F1: 0.7551
+2026-01-21 12:26:34,578 - INFO - Val Loss: 5.4829 | Val Acc: 0.1000 | Val Prec: 0.0928 | Val Rec: 0.1000 | Val F1: 0.0932
+2026-01-21 12:33:31,701 - INFO - Epoch 49 | Train Loss: 0.7760 | Train Acc: 0.7190 | Train Prec: 0.7166 | Train Rec: 0.7190 | Train F1: 0.7172
+2026-01-21 12:33:55,729 - INFO - Val Loss: 5.0788 | Val Acc: 0.2000 | Val Prec: 0.1825 | Val Rec: 0.2000 | Val F1: 0.1744
+2026-01-21 12:40:58,276 - INFO - Epoch 50 | Train Loss: 0.7170 | Train Acc: 0.7475 | Train Prec: 0.7449 | Train Rec: 0.7475 | Train F1: 0.7455
+2026-01-21 12:41:22,411 - INFO - Val Loss: 6.1820 | Val Acc: 0.1150 | Val Prec: 0.1068 | Val Rec: 0.1150 | Val F1: 0.1071
+2026-01-21 12:48:21,413 - INFO - Epoch 51 | Train Loss: 0.6975 | Train Acc: 0.7455 | Train Prec: 0.7424 | Train Rec: 0.7455 | Train F1: 0.7429
+2026-01-21 12:48:45,342 - INFO - Val Loss: 5.6407 | Val Acc: 0.1300 | Val Prec: 0.1308 | Val Rec: 0.1300 | Val F1: 0.1227
+2026-01-21 12:55:40,489 - INFO - Epoch 52 | Train Loss: 0.7217 | Train Acc: 0.7430 | Train Prec: 0.7420 | Train Rec: 0.7430 | Train F1: 0.7420
+2026-01-21 12:56:04,055 - INFO - Val Loss: 5.9721 | Val Acc: 0.1550 | Val Prec: 0.1409 | Val Rec: 0.1550 | Val F1: 0.1327
+2026-01-21 13:03:08,922 - INFO - Epoch 53 | Train Loss: 0.7106 | Train Acc: 0.7440 | Train Prec: 0.7433 | Train Rec: 0.7440 | Train F1: 0.7430
+2026-01-21 13:03:32,543 - INFO - Val Loss: 5.1219 | Val Acc: 0.1400 | Val Prec: 0.1472 | Val Rec: 0.1400 | Val F1: 0.1309
+2026-01-21 13:10:25,277 - INFO - Epoch 54 | Train Loss: 0.6874 | Train Acc: 0.7535 | Train Prec: 0.7519 | Train Rec: 0.7535 | Train F1: 0.7521
+2026-01-21 13:10:48,798 - INFO - Val Loss: 5.9925 | Val Acc: 0.0950 | Val Prec: 0.1122 | Val Rec: 0.0950 | Val F1: 0.0937
+2026-01-21 13:17:44,402 - INFO - Epoch 55 | Train Loss: 0.6760 | Train Acc: 0.7645 | Train Prec: 0.7639 | Train Rec: 0.7645 | Train F1: 0.7633
+2026-01-21 13:18:08,113 - INFO - Val Loss: 5.6037 | Val Acc: 0.1400 | Val Prec: 0.2120 | Val Rec: 0.1400 | Val F1: 0.1467
+2026-01-21 13:25:03,761 - INFO - Epoch 56 | Train Loss: 0.6821 | Train Acc: 0.7500 | Train Prec: 0.7489 | Train Rec: 0.7500 | Train F1: 0.7491
+2026-01-21 13:25:27,515 - INFO - Val Loss: 6.1765 | Val Acc: 0.1000 | Val Prec: 0.0967 | Val Rec: 0.1000 | Val F1: 0.0909
+2026-01-21 13:32:21,954 - INFO - Epoch 57 | Train Loss: 0.6830 | Train Acc: 0.7525 | Train Prec: 0.7508 | Train Rec: 0.7525 | Train F1: 0.7512
+2026-01-21 13:32:45,780 - INFO - Val Loss: 5.9012 | Val Acc: 0.1200 | Val Prec: 0.1358 | Val Rec: 0.1200 | Val F1: 0.1099
+2026-01-21 13:39:41,982 - INFO - Epoch 58 | Train Loss: 0.6890 | Train Acc: 0.7590 | Train Prec: 0.7579 | Train Rec: 0.7590 | Train F1: 0.7582
+2026-01-21 13:40:05,807 - INFO - Val Loss: 5.5329 | Val Acc: 0.1300 | Val Prec: 0.1432 | Val Rec: 0.1300 | Val F1: 0.1148
+2026-01-21 13:47:01,758 - INFO - Epoch 59 | Train Loss: 0.7058 | Train Acc: 0.7510 | Train Prec: 0.7495 | Train Rec: 0.7510 | Train F1: 0.7492
+2026-01-21 13:47:25,375 - INFO - Val Loss: 5.9446 | Val Acc: 0.1500 | Val Prec: 0.1578 | Val Rec: 0.1500 | Val F1: 0.1409
+2026-01-21 13:47:25,377 - INFO - Early stopping triggered.

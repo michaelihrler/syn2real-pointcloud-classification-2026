@@ -1,0 +1,20 @@
+2026-01-29 22:02:39,831 - INFO - Using experiment dir: C:\Users\Michael\Documents\syn2real-pointcloud-classification\reports\pointnetpp\2026-01-29_22-02-39
+2026-01-29 22:02:39,835 - INFO - === Experiment Configuration ===
+2026-01-29 22:02:39,837 - INFO - Model: pointnetpp
+2026-01-29 22:02:39,839 - INFO - Architecture: msg
+2026-01-29 22:02:39,840 - INFO - Device: cpu
+2026-01-29 22:02:39,841 - INFO - Training dataset: synthetic
+2026-01-29 22:02:39,842 - INFO - Validation dataset: finetune_val
+2026-01-29 22:02:39,844 - INFO - Test dataset: evaluation
+2026-01-29 22:02:39,845 - INFO - Batch size: 16
+2026-01-29 22:02:39,846 - INFO - Epochs: 500
+2026-01-29 22:02:39,847 - INFO - Learning rate: 0.0001
+2026-01-29 22:02:39,848 - INFO - Weight decay: 0.0001
+2026-01-29 22:02:39,850 - INFO - Early stopping patience: 30
+2026-01-29 22:02:39,851 - INFO - ReduceLR step size: 4, gamma: 0.2
+2026-01-29 22:02:39,853 - INFO - k-Folds: 3 | Use k-Fold: True
+2026-01-29 22:02:39,854 - INFO - Hyperband: True | Num samples: 10
+2026-01-29 22:02:39,855 - INFO - Num CPUs: 6, Num GPUs: 0
+2026-01-29 22:02:39,856 - INFO - Number of classes: 10
+2026-01-29 22:02:39,862 - INFO - Number of repeated runs: 10
+2026-01-29 22:02:39,868 - INFO - ===============================

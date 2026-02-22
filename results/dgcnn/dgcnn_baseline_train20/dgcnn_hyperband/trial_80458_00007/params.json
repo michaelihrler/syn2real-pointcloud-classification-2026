@@ -1,0 +1,18 @@
+{
+  "architecture": null,
+  "batch_size": 16,
+  "dataset_train": "C:\\Users\\Michael\\Documents\\syn2real-pointcloud-classification\\data\\finetune_val",
+  "dataset_val": "C:\\Users\\Michael\\Documents\\syn2real-pointcloud-classification\\data\\finetune_val",
+  "device": "cpu",
+  "early_stopping_patience": 30,
+  "epochs": 500,
+  "finetuning_path": null,
+  "k_folds": 3,
+  "learning_rate": 0.0005,
+  "lr_gamma": 0.2,
+  "model": "dgcnn",
+  "num_classes": 10,
+  "rlr_step_size": 8,
+  "use_kfold": true,
+  "weight_decay": 1e-06
+}

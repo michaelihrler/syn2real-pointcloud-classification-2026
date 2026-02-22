@@ -1,0 +1,19 @@
+{
+  "architecture": "msg",
+  "batch_size": 8,
+  "dataset_train": "C:\\Users\\micha\\PycharmProjects\\syn2real-pointcloud-classification\\data\\finetune_val_6",
+  "dataset_val": "C:\\Users\\micha\\PycharmProjects\\syn2real-pointcloud-classification\\data\\finetune_val_20",
+  "device": "cpu",
+  "early_stopping_patience": 30,
+  "epochs": 500,
+  "finetune_all_layers": false,
+  "finetuning_path": null,
+  "k_folds": 3,
+  "learning_rate": 0.001,
+  "lr_gamma": 0.5,
+  "model": "pointnetpp",
+  "num_classes": 10,
+  "rlr_step_size": 8,
+  "use_kfold": true,
+  "weight_decay": 0
+}
